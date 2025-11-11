@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>STROT — Learn. Earn. Lead.</title>
+
+  <!-- AOS (Animate on Scroll) -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+  <!-- Swiper (Carousel) -->
+  <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <div class="brand">STROT</div>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="courses.html">Courses</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="btn">Contact</a>
+      </nav>
+      <button id="menu-toggle" class="hamburger" aria-label="menu">☰</button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <img class="hero-bg" src="https://images.unsplash.com/photo-1526378721870-6b7b3b1f4d2a?q=80&w=1600&auto=format&fit=crop&ixlib=rb-4.0.3&s=0b2be3f1f2a1b2b5c6d7e8f9" alt="hero background">
+    <div class="hero-overlay"></div>
+    <div class="container hero-inner">
+      <div class="hero-copy" data-aos="fade-up" data-aos-duration="800">
+        <h1 class="animated-title">Learn. Build. Launch with <span class="gold">STROT</span></h1>
+        <p class="lead">Project-led digital courses in Marketing, Freelancing, Python and Financial skills — designed to convert learning into income.</p>
+        <div class="cta">
+          <a href="courses.html" class="btn primary">Explore Courses</a>
+          <a href="contact.html" class="btn ghost">Get Started</a>
+        </div>
+      </div>
+
+      <div class="hero-card" data-aos="fade-left" data-aos-duration="900">
+        <div class="card">
+          <h4>Featured</h4>
+          <h3>Digital Marketing Bootcamp</h3>
+          <p>6 weeks · Projects · Certificate</p>
+          <a href="course-details.html" class="btn small">View Course</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about container" data-aos="fade-up" data-aos-duration="700">
+    <div class="about-grid">
+      <div>
+        <h2>Why <span class="gold">STROT</span>?</h2>
+        <p>We build short, practical courses focused on real outcomes — freelancing, gigs, and job-ready projects. Learn by doing with mentors and community support.</p>
+        <ul class="checks">
+          <li>Project-based lessons</li>
+          <li>Mentor reviews & community</li>
+          <li>Lifetime access and updates</li>
+        </ul>
+        <a href="courses.html" class="btn primary">See all courses</a>
+      </div>
+      <div class="feature-list" data-aos="fade-left" data-aos-duration="800">
+        <div class="feature"><strong>Hands-on Projects</strong><p>Build actual portfolio pieces.</p></div>
+        <div class="feature"><strong>Placement Help</strong><p>Templates and interview prep.</p></div>
+        <div class="feature"><strong>Freelancing Toolkit</strong><p>Proposals, pricing guides, client scripts.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COURSES PREVIEW -->
+  <section class="courses-preview container">
+    <h2 data-aos="fade-up">Popular Courses</h2>
+    <div class="grid" data-aos="fade-up" data-aos-duration="700">
+      <article class="course-card" data-aos="zoom-in" data-aos-delay="100">
+        <div class="card-media"><img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=aa5f3a6b" alt=""></div>
+        <div class="card-body">
+          <h3>Digital Marketing</h3>
+          <p>Ads, SEO, content & analytics — run real campaigns.</p>
+          <a href="course-details.html" class="btn small">View</a>
+        </div>
+      </article>
+
+      <article class="course-card" data-aos="zoom-in" data-aos-delay="200">
+        <div class="card-media"><img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=5c6d8e3d" alt=""></div>
+        <div class="card-body">
+          <h3>Freelancing</h3>
+          <p>Find clients, price work, and deliver reliably.</p>
+          <a href="course-details.html" class="btn small">View</a>
+        </div>
+      </article>
+
+      <article class="course-card" data-aos="zoom-in" data-aos-delay="300">
+        <div class="card-media"><img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=3a7e4c6f" alt=""></div>
+        <div class="card-body">
+          <h3>Python Programming</h3>
+          <p>Practical automation & data projects to power your portfolio.</p>
+          <a href="course-details.html" class="btn small">View</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- CTA STRIP -->
+  <section class="cta-strip" data-aos="fade-up" data-aos-duration="700">
+    <div class="container cta-strip-inner">
+      <div>
+        <h3>Join our next cohort</h3>
+        <p>Limited seats — get mentorship and project feedback.</p>
+      </div>
+      <div><a href="contact.html" class="btn primary">Reserve a Seat</a></div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS (Swiper) -->
+  <section class="testimonials container" data-aos="fade-up">
+    <h2>What students say</h2>
+    <div class="swiper-container">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide testi">
+          <p>"I landed my first client after completing the freelancing module."</p>
+          <footer>- Anjali</footer>
+        </div>
+        <div class="swiper-slide testi">
+          <p>"Projects helped me build a portfolio quickly."</p>
+          <footer>- Rahul</footer>
+        </div>
+        <div class="swiper-slide testi">
+          <p>"Clear, focused and practical — loved the mentor feedback."</p>
+          <footer>- Priya</footer>
+        </div>
+      </div>
+      <!-- pagination -->
+      <div class="swiper-pagination"></div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div>© <span id="year"></span> STROT</div>
+        <div class="social">Instagram • YouTube • Telegram</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+  <script src="scripts.js"></script>
+  <script>
+    AOS.init({once:true,offset:120});
+    const swiper = new Swiper('.swiper-container',{loop:true,autoplay:{delay:3000},pagination:{el:'.swiper-pagination'}});
+  </script>
+</body>
+</html>

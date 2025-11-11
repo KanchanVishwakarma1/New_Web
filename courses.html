@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Courses — STROT</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <div class="brand">STROT</div>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="courses.html">Courses</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="btn">Contact</a>
+      </nav>
+      <button id="menu-toggle" class="hamburger" aria-label="menu">☰</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1 data-aos="fade-up">Courses</h1>
+    <div class="courses-grid" data-aos="fade-up" data-aos-duration="700">
+      <div class="course-full">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=aa5f3a6b" alt="">
+        <div class="course-full-body">
+          <h3>Digital Marketing Bootcamp</h3>
+          <p>Deep dive into campaigns, analytics, funnels, and growth.</p>
+          <a href="course-details.html" class="btn primary">View Course</a>
+        </div>
+      </div>
+
+      <div class="course-full">
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=5c6d8e3d" alt="">
+        <div class="course-full-body">
+          <h3>Freelancing Masterclass</h3>
+          <p>Get clients, price work, and build lasting freelance income.</p>
+          <a href="course-details.html" class="btn primary">View Course</a>
+        </div>
+      </div>
+
+      <div class="course-full">
+        <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=3a7e4c6f" alt="">
+        <div class="course-full-body">
+          <h3>Practical Python</h3>
+          <p>Automate tasks, scrape data, and build small tools for clients.</p>
+          <a href="course-details.html" class="btn primary">View Course</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer"><div class="container"><div class="footer-inner">© <span id="year"></span> STROT</div></div></footer>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="scripts.js"></script>
+  <script>AOS.init({once:true});</script>
+</body>
+</html>

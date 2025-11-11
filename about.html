@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>About STROT</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <div class="brand">STROT</div>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="courses.html">Courses</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="btn">Contact</a>
+      </nav>
+      <button id="menu-toggle" class="hamburger" aria-label="menu">☰</button>
+    </div>
+  </header>
+
+  <main class="container" data-aos="fade-up">
+    <h1>About STROT</h1>
+    <p>STROT is an outcomes-first learning platform. Our goal is to give learners the tools to build real projects, earn through freelancing and land roles with confidence.</p>
+    <section class="values-grid">
+      <div class="value" data-aos="fade-right" data-aos-duration="700">
+        <h3>Mission</h3>
+        <p>To make practical digital learning accessible to students and early professionals.</p>
+      </div>
+      <div class="value" data-aos="fade-up" data-aos-duration="800">
+        <h3>Approach</h3>
+        <p>Short, high-impact modules with mentor feedback and community support.</p>
+      </div>
+      <div class="value" data-aos="fade-left" data-aos-duration="900">
+        <h3>Community</h3>
+        <p>Peer groups, project reviews and regular AMAs.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container"><div class="footer-inner">© <span id="year"></span> STROT</div></div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="scripts.js"></script>
+  <script>AOS.init({once:true});</script>
+</body>
+</html>
